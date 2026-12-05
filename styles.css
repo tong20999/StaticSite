@@ -56,18 +56,6 @@ img {
   max-width: 100%;
 }
 
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
-}
-
 .container {
   width: 100%;
   max-width: 1180px;
@@ -160,7 +148,7 @@ img {
    ========================================================================== */
 
 .page-hero {
-  padding: 44px 0 28px;
+  padding: 40px 0 24px;
 }
 
 .page-hero-inner {
@@ -168,7 +156,7 @@ img {
   flex-wrap: wrap;
   align-items: flex-end;
   justify-content: space-between;
-  gap: 20px;
+  gap: 16px;
 }
 
 .page-title {
@@ -182,18 +170,18 @@ img {
 }
 
 .page-subtitle {
-  margin: 10px 0 0;
+  margin: 8px 0 0;
   max-width: 620px;
-  font-size: 0.98rem;
+  font-size: 0.96rem;
   color: var(--ink-muted);
 }
 
 .collection-count {
   font-family: var(--font-display);
-  font-size: 0.88rem;
+  font-size: 0.86rem;
   font-weight: 600;
   color: var(--ink-muted);
-  padding: 8px 14px;
+  padding: 7px 14px;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 999px;
@@ -201,125 +189,16 @@ img {
 }
 
 /* ==========================================================================
-   Controls & Quick Navigation
+   Cycle Navigation
    ========================================================================== */
 
-.controls-panel {
+.nav-panel {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 20px 22px;
+  padding: 18px 22px;
   box-shadow: var(--shadow-sm);
-  margin-bottom: 32px;
-}
-
-.controls-top {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 14px;
-  padding-bottom: 18px;
-  border-bottom: 1px solid var(--border);
-}
-
-.search-wrap {
-  position: relative;
-  flex: 1 1 260px;
-  max-width: 380px;
-}
-
-.search-icon {
-  position: absolute;
-  left: 14px;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 17px;
-  height: 17px;
-  color: var(--ink-soft);
-  pointer-events: none;
-}
-
-.search-input {
-  width: 100%;
-  padding: 10px 36px 10px 40px;
-  font-family: var(--font-body);
-  font-size: 0.92rem;
-  color: var(--ink);
-  background: var(--bg);
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  outline: none;
-  transition: border-color var(--transition), background var(--transition), box-shadow var(--transition);
-}
-
-.search-input:focus {
-  background: var(--surface);
-  border-color: var(--accent);
-  box-shadow: 0 0 0 3px rgba(200, 16, 46, 0.12);
-}
-
-.search-clear {
-  position: absolute;
-  right: 10px;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 24px;
-  height: 24px;
-  border: none;
-  background: transparent;
-  color: var(--ink-soft);
-  font-size: 1.1rem;
-  line-height: 1;
-  cursor: pointer;
-  border-radius: 50%;
-  display: none;
-  align-items: center;
-  justify-content: center;
-}
-
-.search-clear.visible {
-  display: inline-flex;
-}
-
-.search-clear:hover {
-  background: var(--surface-subtle);
-  color: var(--ink);
-}
-
-.filter-group {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.filter-btn {
-  appearance: none;
-  border: 1px solid var(--border);
-  background: var(--surface);
-  color: var(--ink-muted);
-  font-family: var(--font-body);
-  font-size: 0.84rem;
-  font-weight: 500;
-  padding: 7px 14px;
-  border-radius: 999px;
-  cursor: pointer;
-  transition: all var(--transition);
-}
-
-.filter-btn:hover {
-  border-color: var(--border-strong);
-  color: var(--ink);
-}
-
-.filter-btn.is-active {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: #ffffff;
-}
-
-.quick-nav {
-  padding-top: 16px;
+  margin-bottom: 36px;
 }
 
 .quick-nav-label {
@@ -341,13 +220,15 @@ img {
 }
 
 .quick-nav-link {
-  display: inline-block;
-  font-size: 0.84rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
   font-weight: 500;
-  color: var(--ink-muted);
+  color: var(--ink);
   background: var(--bg);
-  border: 1px solid transparent;
-  padding: 5px 11px;
+  border: 1px solid var(--border);
+  padding: 6px 12px;
   border-radius: var(--radius-sm);
   transition: all var(--transition);
 }
@@ -355,18 +236,97 @@ img {
 .quick-nav-link:hover {
   color: var(--accent);
   background: var(--accent-tint);
-  border-color: rgba(200, 16, 46, 0.2);
+  border-color: rgba(200, 16, 46, 0.28);
+}
+
+.nav-cycle-tag {
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.quick-nav-link:hover .nav-cycle-tag {
+  color: var(--accent);
 }
 
 /* ==========================================================================
-   Catalog Grid
+   Cycle Sections & Separators
+   ========================================================================== */
+
+.catalog-main {
+  padding-bottom: 68px;
+}
+
+.cycle-section {
+  padding-top: 8px;
+}
+
+.cycle-section + .cycle-section {
+  margin-top: 44px;
+  padding-top: 36px;
+  border-top: 2px solid var(--border-strong);
+}
+
+.cycle-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.cycle-heading-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.cycle-pill {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #ffffff;
+  background: var(--accent);
+  padding: 4px 11px;
+  border-radius: 999px;
+}
+
+.cycle-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+
+.cycle-top-link {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+  transition: color var(--transition);
+}
+
+.cycle-top-link:hover {
+  color: var(--accent);
+}
+
+/* ==========================================================================
+   Catalog Grid & Cards
    ========================================================================== */
 
 .catalog-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
-  gap: 24px;
-  padding-bottom: 64px;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 22px;
 }
 
 .pack-card {
@@ -384,10 +344,6 @@ img {
   transform: translateY(-4px);
   box-shadow: var(--shadow-lg);
   border-color: var(--border-strong);
-}
-
-.pack-card[hidden] {
-  display: none;
 }
 
 .pack-media-link {
@@ -417,8 +373,8 @@ img {
   display: flex;
   flex-direction: column;
   flex: 1;
-  padding: 18px 20px 20px;
-  gap: 12px;
+  padding: 16px 18px 18px;
+  gap: 10px;
 }
 
 .pack-meta {
@@ -460,22 +416,10 @@ img {
   color: #1c6b3a;
 }
 
-.pack-badge[data-type="reference"] {
-  background: #f1eff7;
-  color: #4b3a78;
-}
-
-.pack-index {
-  font-family: var(--font-display);
-  font-size: 0.78rem;
-  font-weight: 600;
-  color: var(--ink-soft);
-}
-
 .pack-title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: 1.24rem;
+  font-size: 1.18rem;
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1.25;
@@ -527,35 +471,6 @@ img {
   background: var(--accent);
   border-color: var(--accent);
   color: #ffffff;
-}
-
-/* ==========================================================================
-   Empty State
-   ========================================================================== */
-
-.empty-state {
-  text-align: center;
-  padding: 56px 24px;
-  background: var(--surface);
-  border: 1px dashed var(--border-strong);
-  border-radius: var(--radius-lg);
-  margin-bottom: 64px;
-}
-
-.empty-state[hidden] {
-  display: none;
-}
-
-.empty-state h2 {
-  margin: 0 0 8px;
-  font-family: var(--font-display);
-  font-size: 1.25rem;
-}
-
-.empty-state p {
-  margin: 0 0 18px;
-  color: var(--ink-muted);
-  font-size: 0.94rem;
 }
 
 /* ==========================================================================
@@ -645,15 +560,20 @@ img {
   }
 
   .page-hero {
-    padding: 28px 0 20px;
+    padding: 28px 0 18px;
   }
 
-  .controls-panel {
+  .nav-panel {
     padding: 16px;
   }
 
   .catalog-grid {
     grid-template-columns: 1fr;
-    gap: 18px;
+    gap: 16px;
+  }
+
+  .cycle-section + .cycle-section {
+    margin-top: 34px;
+    padding-top: 28px;
   }
 }
