@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marvel Champions LCG Card Database — Hall of Heroes</title>
+  <meta name="description" content="Curated Marvel Champions LCG card database browse page featuring Core Set, campaign expansions, scenario packs, hero packs, and All Heroes.">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <img class="brand-logo" src="assets/images/logo.png" alt="Hall of Heroes logo" width="48" height="36">
+        <div class="brand-text">
+          <span class="brand-title">Hall of Heroes</span>
+          <span class="brand-tagline">A Marvel Champions LCG card resource</span>
+        </div>
+      </a>
+      <div class="header-actions">
+        <a class="source-link" href="https://hallofheroeslcg.com/browse/" target="_blank" rel="noopener noreferrer">
+          <span>Full Hall of Heroes</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div>
+          <h1 class="page-title">Marvel Champions LCG card database</h1>
+          <p class="page-subtitle">Browse your selected Core Set, campaign expansions, scenario packs, hero packs, and hero card index.</p>
+        </div>
+        <div class="collection-count" id="visible-count" aria-live="polite">14 of 14 items</div>
+      </div>
+    </section>
+
+    <section class="container" aria-label="Filter and navigation">
+      <div class="controls-panel">
+        <div class="controls-top">
+          <div class="search-wrap">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <label class="sr-only" for="pack-search">Search collection</label>
+            <input id="pack-search" class="search-input" type="search" placeholder="Filter by title (e.g. Kang, Wolverine)..." autocomplete="off">
+            <button id="search-clear" class="search-clear" type="button" aria-label="Clear search">&times;</button>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter by category">
+            <button class="filter-btn is-active" type="button" data-filter="all">All (14)</button>
+            <button class="filter-btn" type="button" data-filter="core">Core &amp; Campaigns (7)</button>
+            <button class="filter-btn" type="button" data-filter="scenario">Scenarios (3)</button>
+            <button class="filter-btn" type="button" data-filter="hero">Heroes (3)</button>
+            <button class="filter-btn" type="button" data-filter="reference">Reference (1)</button>
+          </div>
+        </div>
+
+        <nav class="quick-nav" aria-label="Quick navigation">
+          <p class="quick-nav-label">Navigation</p>
+          <ul class="quick-nav-list">
+            <li><a class="quick-nav-link" href="#core-set">Core Set</a></li>
+            <li><a class="quick-nav-link" href="#green-goblin">The Green Goblin</a></li>
+            <li><a class="quick-nav-link" href="#rise-of-red-skull">The Rise of Red Skull</a></li>
+            <li><a class="quick-nav-link" href="#kang">Kang</a></li>
+            <li><a class="quick-nav-link" href="#all-heroes">All Heroes</a></li>
+            <li><a class="quick-nav-link" href="#galaxys-most-wanted">Galaxy's Most Wanted</a></li>
+            <li><a class="quick-nav-link" href="#mad-titans-shadow">The Mad Titan's Shadow</a></li>
+            <li><a class="quick-nav-link" href="#the-hood">The Hood</a></li>
+            <li><a class="quick-nav-link" href="#valkyrie">Valkyrie</a></li>
+            <li><a class="quick-nav-link" href="#phoenix">Phoenix</a></li>
+            <li><a class="quick-nav-link" href="#wolverine">Wolverine</a></li>
+            <li><a class="quick-nav-link" href="#next-evolution">NeXt Evolution</a></li>
+            <li><a class="quick-nav-link" href="#age-of-apocalypse">The Age of Apocalypse</a></li>
+            <li><a class="quick-nav-link" href="#fear-no-evil">Fear No Evil</a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+
+    <section class="container" aria-label="Selected packs">
+      <div class="catalog-grid" id="catalog-grid">
+        <!-- 1. Core Set -->
+        <article class="pack-card" id="core-set" data-category="core" data-title="core set">
+          <a class="pack-media-link" href="https://hallofheroeslcg.com/core-set-2/" target="_blank" rel="noopener noreferrer">
+            <img class="pack-image" src="assets/images/core-set.jpg" alt="Core Set" loading="eager">
+          </a>
+          <div class="pack-body">
+            <div class="pack-meta">
+              <span class="pack-badge" data-type="core">Core Set</span>
+              <span class="pack-index">01</span>
+            </div>
+            <h2 class="pack-title">
+              <a href="https://hallofheroeslcg.com/core-set-2/" target="_blank" rel="noopener noreferrer">Core Set</a>
+            </h2>
+            <div class="pack-links">
+              <a class="pack-btn pack-btn--primary" href="https://hallofheroeslcg.com/core-set-2/" target="_blank" rel="noopener noreferrer">View Cards</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. The Green Goblin -->
+        <article class="pack-card" id="green-goblin" data-category="scenario" data-title="the green goblin cycle 1 scenario pack">
+          <a class="pack-media-link" href="https://hallofheroeslcg.com/green-goblin/" target="_blank" rel="noopener noreferrer">
+            <img class="pack-image" src="assets/images/green-goblin.webp" alt="The Green Goblin" loading="eager">
+          </a>
+          <div class="pack-body">
+            <div class="pack-meta">
+              <span class="pack-badge" data-type="scenario">Scenario Pack</span>
+              <span class="pack-index">02</span>
+            </div>
+            <h2 class="pack-title">
+              <a href="https://hallofheroeslcg.com/green-goblin/" target="_blank" rel="noopener noreferrer">The Green Goblin</a>
+            </h2>
+            <div class="pack-links">
+              <a class="pack-btn pack-btn--primary" href="https://hallofheroeslcg.com/green-goblin/" target="_blank" rel="noopener noreferrer">View Cards</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. The Rise of Red Skull -->
+        <article class="pack-card" id="rise-of-red-skull" data-category="core" data-title="the rise of red skull campaign expansion">
+          <a class="pack-media-link" href="https://hallofheroeslcg.com/the-rise-of-red-skull/" target="_blank" rel="noopener noreferrer">
+            <img class="pack-image" src="assets/images/rise-of-red-skull.jpeg" alt="The Rise of Red Skull" loading="eager">
+          </a>
+          <div class="pack-body">
+            <div class="pack-meta">
+              <span class="pack-badge" data-type="campaign">Campaign Expansion</span>
+              <span class="pack-index">03</span>
+            </div>
+            <h2 class="pack-title">
+              <a href="https://hallofheroeslcg.com/the-rise-of-red-skull/" target="_blank" rel="noopener noreferrer">The Rise of Red Skull</a>
+            </h2>
+            <div class="pack-links">
+              <a class="pack-btn pack-btn--primary" href="https://hallofheroeslcg.com/the-rise-of-red-skull/" target="_blank" rel="noopener noreferrer">Encounter</a>
+              <a class="pack-btn" href="https://hallofheroeslcg.com/the-rise-of-red-skull-player-cards/" target="_blank" rel="noopener noreferrer">Player</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Kang -->
+        <article class="pack-card" id="kang" data-category="scenario" data-title="kang the once and future kang cycle 2 scenario pack">
+          <a class="pack-media-link" href="https://hallofheroeslcg.com/the-once-and-future-kang/" target="_blank" rel="noopener noreferrer">
+            <img class="pack-image" src="assets/images/kang.webp" alt="Kang" loading="lazy">
+          </a>
+          <div class="pack-body">
+            <div class="pack-meta">
+              <span class="pack-badge" data-type="scenario">Scenario Pack</span>
+              <span class="pack-index">04</span>
+            </div>
+            <h2 class="pack-title">
+              <a href="https://hallofheroeslcg.com/the-once-and-future-kang/" target="_blank" rel="noopener noreferrer">Kang</a>
+            </h2>
+            <div class="pack-links">
+              <a class="pack-btn pack-btn--primary" href="https://hallofheroeslcg.com/the-once-and-future-kang/" target="_blank" rel="noopener noreferrer">View Cards</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. All Heroes -->
+        <article class="pack-card" id="all-heroes" data-category="reference" data-title="all heroes index reference">
+          <a class="pack-media-link" href="https://hallofheroeslcg.com/all-heroes/" target="_blank" rel="noopener noreferrer">
+            <img class="pack-image" src="assets/images/all-heroes.jpg" alt="All Heroes" loading="lazy">
+          </a>
+          <div class="pack-body">
+            <div class="pack-meta">
+              <span class="pack-badge" data-type="reference">Card Index</span>
+              <span class="pack-index">05</span>
+            </div>
+            <h2 class="pack-title">
+              <a href="https://hallofheroeslcg.com/all-heroes/" target="_blank" rel="noopener noreferrer">All Heroes</a>
+            </h2>
+            <div class="pack-links">
+              <a class="pack-btn pack-btn--primary" href="https://hallofheroeslcg.com/all-heroes/" target="_blank" rel="noopener noreferrer">Browse Heroes</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Galaxy's Most Wanted -->
+        <article class="pack-card" id="galaxys-most-wanted" data-category="core" data-title="galaxy's most wanted galaxys most wanted campaign expansion">
+          <a class="pack-media-link" href="https://hallofheroeslcg.com/galaxys-most-wanted-encounters-and-mods/" target="_blank" rel="noopener noreferrer">
+            <img class="pack-image" src="assets/images/galaxys-most-wanted.jpg" alt="Galaxy's Most Wanted" loading="lazy">
+          </a>
+          <div class="pack-body">
+            <div class="pack-meta">
+              <span class="pack-badge" data-type="campaign">Campaign Expansion</span>
+              <span class="pack-index">06</span>
+            </div>
+            <h2 class="pack-title">
+              <a href="https://hallofheroeslcg.com/galaxys-most-wanted-encounters-and-mods/" target="_blank" rel="noopener noreferrer">Galaxy's Most Wanted</a>
+            </h2>
+            <div class="pack-links">
+              <a class="pack-btn pack-btn--primary" href="https://hallofheroeslcg.com/galaxys-most-wanted-encounters-and-mods/" target="_blank" rel="noopener noreferrer">Encounter</a>
+              <a class="pack-btn" href="https://hallofheroeslcg.com/galaxys-most-wanted/" target="_blank" rel="noopener noreferrer">Player</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7. The Mad Titan's Shadow -->
+        <article class="pack-card" id="mad-titans-shadow" data-category="core" data-title="the mad titan's shadow mad titans shadow campaign expansion">
+          <a class="pack-media-link" href="https://hallofheroeslcg.com/the-mad-titans-shadow-encounters-and-mods/" target="_blank" rel="noopener noreferrer">
+            <img class="pack-image" src="assets/images/mad-titans-shadow.png" alt="The Mad Titan's Shadow" loading="lazy">
+          </a>
+          <div class="pack-body">
+            <div class="pack-meta">
+              <span class="pack-badge" data-type="campaign">Campaign Expansion</span>
+              <span class="pack-index">07</span>
+            </div>
+            <h2 class="pack-title">
+              <a href="https://hallofheroeslcg.com/the-mad-titans-shadow-encounters-and-mods/" target="_blank" rel="noopener noreferrer">The Mad Titan's Shadow</a>
+            </h2>
+            <div class="pack-links">
+              <a class="pack-btn pack-btn--primary" href="https://hallofheroeslcg.com/the-mad-titans-shadow-encounters-and-mods/" target="_blank" rel="noopener noreferrer">Encounter</a>
+              <a class="pack-btn" href="https://hallofheroeslcg.com/the-mad-titans-shadow/" target="_blank" rel="noopener noreferrer">Player</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8. The Hood -->
+        <article class="pack-card" id="the-hood" data-category="scenario" data-title="the hood cycle 4 scenario pack">
+          <a class="pack-media-link" href="https://hallofheroeslcg.com/the-hood/" target="_blank" rel="noopener noreferrer">
+            <img class="pack-image" src="assets/images/the-hood.webp" alt="The Hood" loading="lazy">
+          </a>
+          <div class="pack-body">
+            <div class="pack-meta">
+              <span class="pack-badge" data-type="scenario">Scenario Pack</span>
+              <span class="pack-index">08</span>
+            </div>
+            <h2 class="pack-title">
+              <a href="https://hallofheroeslcg.com/the-hood/" target="_blank" rel="noopener noreferrer">The Hood</a>
+            </h2>
+            <div class="pack-links">
+              <a class="pack-btn pack-btn--primary" href="https://hallofheroeslcg.com/the-hood/" target="_blank" rel="noopener noreferrer">View Cards</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 9. Valkyrie -->
+        <article class="pack-card" id="valkyrie" data-category="hero" data-title="valkyrie brunnhilde cycle 4 hero pack">
+          <a class="pack-media-link" href="https://hallofheroeslcg.com/brunnhilde-valkyrie/" target="_blank" rel="noopener noreferrer">
+            <img class="pack-image" src="assets/images/valkyrie.webp" alt="Valkyrie" loading="lazy">
+          </a>
+          <div class="pack-body">
+            <div class="pack-meta">
+              <span class="pack-badge" data-type="hero">Hero Pack</span>
+              <span class="pack-index">09</span>
+            </div>
+            <h2 class="pack-title">
+              <a href="https://hallofheroeslcg.com/brunnhilde-valkyrie/" target="_blank" rel="noopener noreferrer">Valkyrie</a>
+            </h2>
+            <div class="pack-links">
+              <a class="pack-btn pack-btn--primary" href="https://hallofheroeslcg.com/brunnhilde-valkyrie/" target="_blank" rel="noopener noreferrer">View Cards</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 10. Phoenix -->
+        <article class="pack-card" id="phoenix" data-category="hero" data-title="phoenix jean grey cycle 6 hero pack">
+          <a class="pack-media-link" href="https://hallofheroeslcg.com/jean-grey-phoenix/" target="_blank" rel="noopener noreferrer">
+            <img class="pack-image" src="assets/images/phoenix.png" alt="Phoenix" loading="lazy">
+          </a>
+          <div class="pack-body">
+            <div class="pack-meta">
+              <span class="pack-badge" data-type="hero">Hero Pack</span>
+              <span class="pack-index">10</span>
+            </div>
+            <h2 class="pack-title">
+              <a href="https://hallofheroeslcg.com/jean-grey-phoenix/" target="_blank" rel="noopener noreferrer">Phoenix</a>
+            </h2>
+            <div class="pack-links">
+              <a class="pack-btn pack-btn--primary" href="https://hallofheroeslcg.com/jean-grey-phoenix/" target="_blank" rel="noopener noreferrer">View Cards</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 11. Wolverine -->
+        <article class="pack-card" id="wolverine" data-category="hero" data-title="wolverine logan cycle 6 hero pack">
+          <a class="pack-media-link" href="https://hallofheroeslcg.com/logan-wolverine/" target="_blank" rel="noopener noreferrer">
+            <img class="pack-image" src="assets/images/wolverine.png" alt="Wolverine" loading="lazy">
+          </a>
+          <div class="pack-body">
+            <div class="pack-meta">
+              <span class="pack-badge" data-type="hero">Hero Pack</span>
+              <span class="pack-index">11</span>
+            </div>
+            <h2 class="pack-title">
+              <a href="https://hallofheroeslcg.com/logan-wolverine/" target="_blank" rel="noopener noreferrer">Wolverine</a>
+            </h2>
+            <div class="pack-links">
+              <a class="pack-btn pack-btn--primary" href="https://hallofheroeslcg.com/logan-wolverine/" target="_blank" rel="noopener noreferrer">View Cards</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 12. NeXt Evolution -->
+        <article class="pack-card" id="next-evolution" data-category="core" data-title="next evolution campaign expansion">
+          <a class="pack-media-link" href="https://hallofheroeslcg.com/next-evolution/" target="_blank" rel="noopener noreferrer">
+            <img class="pack-image" src="assets/images/next-evolution.png" alt="NeXt Evolution" loading="lazy">
+          </a>
+          <div class="pack-body">
+            <div class="pack-meta">
+              <span class="pack-badge" data-type="campaign">Campaign Expansion</span>
+              <span class="pack-index">12</span>
+            </div>
+            <h2 class="pack-title">
+              <a href="https://hallofheroeslcg.com/next-evolution/" target="_blank" rel="noopener noreferrer">NeXt Evolution</a>
+            </h2>
+            <div class="pack-links">
+              <a class="pack-btn pack-btn--primary" href="https://hallofheroeslcg.com/next-evolution/" target="_blank" rel="noopener noreferrer">View Cards</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 13. The Age of Apocalypse -->
+        <article class="pack-card" id="age-of-apocalypse" data-category="core" data-title="the age of apocalypse campaign expansion">
+          <a class="pack-media-link" href="https://hallofheroeslcg.com/the-age-of-apocalypse/" target="_blank" rel="noopener noreferrer">
+            <img class="pack-image" src="assets/images/age-of-apocalypse.png" alt="The Age of Apocalypse" loading="lazy">
+          </a>
+          <div class="pack-body">
+            <div class="pack-meta">
+              <span class="pack-badge" data-type="campaign">Campaign Expansion</span>
+              <span class="pack-index">13</span>
+            </div>
+            <h2 class="pack-title">
+              <a href="https://hallofheroeslcg.com/the-age-of-apocalypse/" target="_blank" rel="noopener noreferrer">The Age of Apocalypse</a>
+            </h2>
+            <div class="pack-links">
+              <a class="pack-btn pack-btn--primary" href="https://hallofheroeslcg.com/the-age-of-apocalypse/" target="_blank" rel="noopener noreferrer">View Cards</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 14. Fear No Evil -->
+        <article class="pack-card" id="fear-no-evil" data-category="core" data-title="fear no evil campaign expansion">
+          <a class="pack-media-link" href="https://hallofheroeslcg.com/fear-no-evil/" target="_blank" rel="noopener noreferrer">
+            <img class="pack-image" src="assets/images/fear-no-evil.png" alt="Fear No Evil" loading="lazy">
+          </a>
+          <div class="pack-body">
+            <div class="pack-meta">
+              <span class="pack-badge" data-type="campaign">Campaign Expansion</span>
+              <span class="pack-index">14</span>
+            </div>
+            <h2 class="pack-title">
+              <a href="https://hallofheroeslcg.com/fear-no-evil/" target="_blank" rel="noopener noreferrer">Fear No Evil</a>
+            </h2>
+            <div class="pack-links">
+              <a class="pack-btn pack-btn--primary" href="https://hallofheroeslcg.com/fear-no-evil/" target="_blank" rel="noopener noreferrer">View Cards</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-state" id="empty-state" hidden>
+        <h2>No matching packs</h2>
+        <p>Try clearing your search or switching back to All items.</p>
+        <button class="pack-btn pack-btn--primary" id="reset-filters" type="button">Reset filters</button>
+      </div>
+    </section>
+  </main>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Custom static browse list based on <a href="https://hallofheroeslcg.com/browse/" target="_blank" rel="noopener noreferrer">Hall of Heroes</a>.</span>
+      <span>Marvel Champions: The Card Game &copy; Fantasy Flight Games / Marvel.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
