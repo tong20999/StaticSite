@@ -35,35 +35,6 @@
   </header>
 
   <main>
-    <section class="page-hero">
-      <div class="container page-hero-inner">
-        <div>
-          <h1 class="page-title">Marvel Champions LCG card database</h1>
-          <p class="page-subtitle">Browse your selected Core Set, campaign expansions, scenario packs, and hero packs organized by cycle.</p>
-        </div>
-        <div class="collection-count-group">
-          <div class="collection-count">10 packs &middot; 5 cycles</div>
-          <div class="collection-count collection-count--firsthand">&#9733; 3 มือหนึ่ง</div>
-        </div>
-      </div>
-    </section>
-
-    <section class="container" aria-label="Cycle navigation">
-      <nav class="nav-panel" aria-label="Jump to cycle">
-        <p class="quick-nav-label">Navigation</p>
-        <ul class="quick-nav-list">
-          <li><a class="quick-nav-link" href="#cycle-1"><span class="nav-cycle-tag">Cycle 1</span> Core Set</a></li>
-          <li><a class="quick-nav-link" href="#cycle-2"><span class="nav-cycle-tag">Cycle 2</span> The Rise of Red Skull</a></li>
-          <li hidden><a class="quick-nav-link" href="#cycle-3"><span class="nav-cycle-tag">Cycle 3</span> Galaxy's Most Wanted</a></li>
-          <li><a class="quick-nav-link" href="#cycle-4"><span class="nav-cycle-tag">Cycle 4</span> The Mad Titan's Shadow</a></li>
-          <li><a class="quick-nav-link" href="#cycle-6"><span class="nav-cycle-tag">Cycle 6</span> Mutant Genesis Wave</a></li>
-          <li><a class="quick-nav-link" href="#cycle-7"><span class="nav-cycle-tag">Cycle 7</span> NeXt Evolution</a></li>
-          <li hidden><a class="quick-nav-link" href="#cycle-8"><span class="nav-cycle-tag">Cycle 8</span> The Age of Apocalypse</a></li>
-          <li hidden><a class="quick-nav-link" href="#cycle-11"><span class="nav-cycle-tag">Cycle 11</span> Fear No Evil</a></li>
-        </ul>
-      </nav>
-    </section>
-
     <div class="container catalog-main">
       <!-- ================================================================
            Core Set & Cycle 1
@@ -78,7 +49,7 @@
         </div>
 
         <div class="catalog-grid">
-          <article class="pack-card" id="core-set">
+          <article class="pack-card" id="core-set" hidden>
             <a class="pack-media-link" href="https://hallofheroeslcg.com/core-set-2/" target="_blank" rel="noopener noreferrer">
               <img class="pack-image" src="assets/images/core-set.jpg" alt="Core Set" loading="eager">
             </a>
@@ -97,9 +68,10 @@
           </article>
 
           <article class="pack-card" id="green-goblin">
-            <a class="pack-media-link" href="https://hallofheroeslcg.com/green-goblin/" target="_blank" rel="noopener noreferrer">
-              <img class="pack-image" src="assets/images/green-goblin.webp" alt="The Green Goblin" loading="eager">
-            </a>
+            <button type="button" class="pack-media-link pack-media-btn" data-gallery="assets/photos/green-goblin/1.jpg|assets/photos/green-goblin/2.jpg|assets/photos/green-goblin/3.jpg|assets/photos/green-goblin/4.jpg|assets/photos/green-goblin/5.jpg" data-title="The Green Goblin" data-price="฿1,200 THB" data-tag="" aria-label="View photos of The Green Goblin (5 photos)">
+              <img class="pack-image" src="assets/photos/green-goblin/1.jpg" alt="The Green Goblin photo" loading="eager">
+              <span class="photo-count-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>5 photos</span>
+            </button>
             <div class="pack-body">
               <div class="pack-meta">
                 <span class="pack-badge" data-type="scenario">Scenario Pack</span>
@@ -130,9 +102,10 @@
 
         <div class="catalog-grid">
           <article class="pack-card" id="rise-of-red-skull">
-            <a class="pack-media-link" href="https://hallofheroeslcg.com/the-rise-of-red-skull/" target="_blank" rel="noopener noreferrer">
-              <img class="pack-image" src="assets/images/rise-of-red-skull.jpeg" alt="The Rise of Red Skull" loading="eager">
-            </a>
+            <button type="button" class="pack-media-link pack-media-btn" data-gallery="assets/photos/rise-of-red-skull/1.jpg|assets/photos/rise-of-red-skull/2.jpg" data-title="The Rise of Red Skull" data-price="฿4,500 THB" data-tag="" aria-label="View photos of The Rise of Red Skull (2 photos)">
+              <img class="pack-image" src="assets/photos/rise-of-red-skull/1.jpg" alt="The Rise of Red Skull photo" loading="eager">
+              <span class="photo-count-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>2 photos</span>
+            </button>
             <div class="pack-body">
               <div class="pack-meta">
                 <span class="pack-badge" data-type="campaign">Campaign Expansion</span>
@@ -150,9 +123,10 @@
 
           <article class="pack-card pack-card--firsthand" id="kang">
             <span class="firsthand-badge"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>มือหนึ่ง</span>
-            <a class="pack-media-link" href="https://hallofheroeslcg.com/the-once-and-future-kang/" target="_blank" rel="noopener noreferrer">
-              <img class="pack-image" src="assets/images/kang.webp" alt="Kang" loading="lazy">
-            </a>
+            <button type="button" class="pack-media-link pack-media-btn" data-gallery="assets/photos/kang/1.jpg|assets/photos/kang/2.jpg" data-title="Kang" data-price="฿1,000 THB" data-tag="มือหนึ่ง · ซีลเดิมไม่เคยแกะ" aria-label="View photos of Kang (2 photos)">
+              <img class="pack-image" src="assets/photos/kang/1.jpg" alt="Kang photo" loading="eager">
+              <span class="photo-count-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>2 photos</span>
+            </button>
             <div class="pack-body">
               <div class="pack-meta">
                 <span class="pack-badge" data-type="scenario">Scenario Pack</span>
@@ -222,9 +196,10 @@
           </article>
 
           <article class="pack-card" id="scarlet-witch">
-            <a class="pack-media-link" href="https://hallofheroeslcg.com/scarlet-witch/" target="_blank" rel="noopener noreferrer">
-              <img class="pack-image" src="assets/images/scarlet-witch.webp" alt="Scarlet Witch" loading="lazy">
-            </a>
+            <button type="button" class="pack-media-link pack-media-btn" data-gallery="assets/photos/scarlet-witch/1.jpg" data-title="Scarlet Witch" data-price="฿1,500 THB" data-tag="" aria-label="View photos of Scarlet Witch (1 photo)">
+              <img class="pack-image" src="assets/photos/scarlet-witch/1.jpg" alt="Scarlet Witch photo" loading="lazy">
+              <span class="photo-count-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>1 photo</span>
+            </button>
             <div class="pack-body">
               <div class="pack-meta">
                 <span class="pack-badge" data-type="hero">Hero Pack</span>
@@ -365,7 +340,7 @@
         </div>
 
         <div class="catalog-grid">
-          <article class="pack-card" id="mad-titans-shadow">
+          <article class="pack-card" id="mad-titans-shadow" hidden>
             <a class="pack-media-link" href="https://hallofheroeslcg.com/the-mad-titans-shadow-encounters-and-mods/" target="_blank" rel="noopener noreferrer">
               <img class="pack-image" src="assets/images/mad-titans-shadow.png" alt="The Mad Titan's Shadow" loading="lazy">
             </a>
@@ -385,9 +360,10 @@
           </article>
 
           <article class="pack-card" id="the-hood">
-            <a class="pack-media-link" href="https://hallofheroeslcg.com/the-hood/" target="_blank" rel="noopener noreferrer">
-              <img class="pack-image" src="assets/images/the-hood.webp" alt="The Hood" loading="lazy">
-            </a>
+            <button type="button" class="pack-media-link pack-media-btn" data-gallery="assets/photos/the-hood/1.jpg|assets/photos/the-hood/2.jpg|assets/photos/the-hood/3.jpg|assets/photos/the-hood/4.jpg|assets/photos/the-hood/5.jpg" data-title="The Hood" data-price="฿2,500 THB" data-tag="" aria-label="View photos of The Hood (5 photos)">
+              <img class="pack-image" src="assets/photos/the-hood/1.jpg" alt="The Hood photo" loading="lazy">
+              <span class="photo-count-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>5 photos</span>
+            </button>
             <div class="pack-body">
               <div class="pack-meta">
                 <span class="pack-badge" data-type="scenario">Scenario Pack</span>
@@ -438,9 +414,10 @@
         <div class="catalog-grid">
           <article class="pack-card pack-card--firsthand" id="phoenix">
             <span class="firsthand-badge"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>มือหนึ่ง</span>
-            <a class="pack-media-link" href="https://hallofheroeslcg.com/jean-grey-phoenix/" target="_blank" rel="noopener noreferrer">
-              <img class="pack-image" src="assets/images/phoenix.png" alt="Phoenix" loading="lazy">
-            </a>
+            <button type="button" class="pack-media-link pack-media-btn" data-gallery="assets/photos/phoenix/1.jpg|assets/photos/phoenix/2.jpg" data-title="Phoenix" data-price="฿4,000 THB" data-tag="มือหนึ่ง · ซีลเดิมไม่เคยแกะ" aria-label="View photos of Phoenix (2 photos)">
+              <img class="pack-image" src="assets/photos/phoenix/1.jpg" alt="Phoenix photo" loading="lazy">
+              <span class="photo-count-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>2 photos</span>
+            </button>
             <div class="pack-body">
               <div class="pack-meta">
                 <span class="pack-badge" data-type="hero">Hero Pack</span>
@@ -456,9 +433,10 @@
           </article>
 
           <article class="pack-card" id="wolverine">
-            <a class="pack-media-link" href="https://hallofheroeslcg.com/logan-wolverine/" target="_blank" rel="noopener noreferrer">
-              <img class="pack-image" src="assets/images/wolverine.png" alt="Wolverine" loading="lazy">
-            </a>
+            <button type="button" class="pack-media-link pack-media-btn" data-gallery="assets/photos/wolverine/1.jpg|assets/photos/wolverine/2.jpg|assets/photos/wolverine/3.jpg" data-title="Wolverine" data-price="฿3,000 THB" data-tag="" aria-label="View photos of Wolverine (3 photos)">
+              <img class="pack-image" src="assets/photos/wolverine/1.jpg" alt="Wolverine photo" loading="lazy">
+              <span class="photo-count-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>3 photos</span>
+            </button>
             <div class="pack-body">
               <div class="pack-meta">
                 <span class="pack-badge" data-type="hero">Hero Pack</span>
@@ -490,9 +468,10 @@
         <div class="catalog-grid">
           <article class="pack-card pack-card--firsthand" id="next-evolution">
             <span class="firsthand-badge"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>มือหนึ่ง</span>
-            <a class="pack-media-link" href="https://hallofheroeslcg.com/next-evolution/" target="_blank" rel="noopener noreferrer">
-              <img class="pack-image" src="assets/images/next-evolution.png" alt="NeXt Evolution" loading="lazy">
-            </a>
+            <button type="button" class="pack-media-link pack-media-btn" data-gallery="assets/photos/next-evolution/1.jpg|assets/photos/next-evolution/2.jpg" data-title="NeXt Evolution" data-price="฿2,500 THB" data-tag="มือหนึ่ง · ซีลเดิมไม่เคยแกะ" aria-label="View photos of NeXt Evolution (2 photos)">
+              <img class="pack-image" src="assets/photos/next-evolution/1.jpg" alt="NeXt Evolution photo" loading="lazy">
+              <span class="photo-count-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>2 photos</span>
+            </button>
             <div class="pack-body">
               <div class="pack-meta">
                 <span class="pack-badge" data-type="campaign">Campaign Expansion</span>
@@ -591,6 +570,36 @@
       <span>Marvel Champions: The Card Game &copy; Fantasy Flight Games / Marvel.</span>
     </div>
   </footer>
+
+  <div class="photo-modal" id="photo-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="photo-modal-dialog">
+      <div class="photo-modal-header">
+        <div class="photo-modal-info">
+          <h2 class="photo-modal-title" id="modal-title"></h2>
+          <span class="photo-modal-price" id="modal-price"></span>
+          <span class="photo-modal-tag" id="modal-tag" hidden></span>
+        </div>
+        <button class="photo-modal-close" id="modal-close" type="button" aria-label="Close photo viewer">&times;</button>
+      </div>
+      <div class="photo-modal-stage" id="modal-stage">
+        <button class="slider-btn slider-btn--prev" id="modal-prev" type="button" aria-label="Previous photo">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+        <img class="photo-modal-img" id="modal-img" src="" alt="">
+        <button class="slider-btn slider-btn--next" id="modal-next" type="button" aria-label="Next photo">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+      <div class="photo-modal-footer" id="modal-footer">
+        <div class="photo-modal-counter" id="modal-counter"></div>
+        <div class="photo-modal-thumbs" id="modal-thumbs"></div>
+      </div>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
