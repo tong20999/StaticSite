@@ -260,6 +260,10 @@ img {
    Cycle Sections & Separators
    ========================================================================== */
 
+[hidden] {
+  display: none !important;
+}
+
 .catalog-main {
   padding-bottom: 68px;
 }
@@ -268,7 +272,7 @@ img {
   padding-top: 8px;
 }
 
-.cycle-section + .cycle-section {
+.cycle-section:not([hidden]) ~ .cycle-section:not([hidden]) {
   margin-top: 44px;
   padding-top: 36px;
   border-top: 2px solid var(--border-strong);
@@ -506,9 +510,32 @@ img {
   color: var(--accent);
 }
 
+.pack-price {
+  margin: 2px 0 0;
+  font-family: var(--font-display);
+  font-size: 1.32rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.pack-card--firsthand .pack-price {
+  color: #92400e;
+}
+
+.pack-price-unit {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+}
+
 .pack-links {
   margin-top: auto;
-  padding-top: 6px;
+  padding-top: 8px;
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
@@ -543,6 +570,18 @@ img {
 .pack-btn--primary:hover {
   background: var(--accent);
   border-color: var(--accent);
+  color: #ffffff;
+}
+
+.pack-btn--shopee {
+  background: #ee4d2d;
+  border-color: #ee4d2d;
+  color: #ffffff;
+}
+
+.pack-btn--shopee:hover {
+  background: #d73d1e;
+  border-color: #d73d1e;
   color: #ffffff;
 }
 
